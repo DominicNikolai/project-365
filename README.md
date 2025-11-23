@@ -1,0 +1,7 @@
+[![Foto Preview](preview/project-365.avif)](https://DominicNikolai.github.io/project-365)
+
+<div align="center" style="display: flex; justify-content: center;">
+  <a  href="https://github.com/DominicNikolai/project-364" target="_blank">&#8592;</a>
+  &nbsp;&nbsp;
+  <a  href="https://github.com/DominicNikolai/project-366" target="_blank">&#8594;</a>
+</div>
